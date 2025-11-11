@@ -1,0 +1,160 @@
+/* Existing styles... */
+
+/* General Styles */
+body {
+    background: #f4f4f4 ;
+    background-size: contain;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    color: #333;
+    background-image: url("data:image/jpeg;base64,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");
+    background-repeat: repeat; 
+}
+
+
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Container for Homepage Boxes */
+.container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+/* Box Styling */
+.box {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 200px;
+    text-align: center;
+}
+
+/* Button Styling */
+.button,
+button {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 10px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.button:hover,
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Form Styles */
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="password"] {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    max-width: 600px;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Link Styles */
+a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+/* Admin Dashboard Styles */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+ul li a {
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border-radius: 4px;
+    display: block;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+ul li a:hover {
+    background-color: #0056b3;
+}
+
+/* Additional CSS for Image */
+
+/* Logo Styling */
+.logo {
+    display: block;
+    margin: 0 auto 20px; /* Centers the image and adds space below it */
+    width: 300px; /* Adjust the width as needed */
+}

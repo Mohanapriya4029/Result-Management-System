@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Subject</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Add Subject</h2>
+    <form method="POST">
+        <input type="text" name="subject_code" placeholder="Subject Code" required>
+        <input type="text" name="subject_name" placeholder="Subject Name" required>
+        <button type="submit">Add Subject</button>
+    </form>
+</body>
+</html>
